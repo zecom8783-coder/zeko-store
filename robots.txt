@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zecom8783-coder.github.io/zeko-store/sitemap.xml
